@@ -1,3 +1,11 @@
 # The readable page stays on this machine only — the repo is public, and
 # committing it would publish the content the password gate protects.
 src/site.html
+
+# Launch site: readable sources and local preview stay off the public repo until opening day.
+src/launch-site.mjs
+preview/
+.claude/
+
+# Full-size image originals (the site uses lighter copies in assets/).
+originals/
