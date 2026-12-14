@@ -561,6 +561,9 @@ footer .links{flex-wrap:wrap}
 
 /* ticker yellow brighter on the orange (Nicklas, Dec 2026) */
 .home .ticker,.pg .ticker{color:#ffd21a}
+
+/* ticker stays put under the menu bar while scrolling (Nicklas, Dec 2026) */
+.home .ticker,.pg .ticker{position:sticky;top:var(--navh,67px);z-index:49}
 </style></head>
 <body><div data-page="accueil"><div class="home chrome"><nav aria-label="Menu principal">
   <a class="logo" href="#accueil" aria-label="oloa, accueil"><span class="mk" style="--m:url(assets/logo_oloa_black.png);aspect-ratio:760/369"></span></a>
@@ -1020,4 +1023,5 @@ document.querySelectorAll('.home.chrome nav').forEach(nav=>{ const b=nav.querySe
   document.addEventListener('click', (e) => { const a = e.target.closest('a[href^="#"]'); if (!a) return; want = a.dataset.scroll || null;
     if (a.getAttribute('href') === location.hash || (a.getAttribute('href') === '#accueil' && !location.hash)) { e.preventDefault(); show(); } });
   addEventListener('hashchange', show); show(); })();
-</script></body></html>
+</script><script>/* keep the sticky ticker flush under the menu bar */(function(){function f(){var n=[].find.call(document.querySelectorAll(".mnav"),function(e){return e.offsetHeight});if(n)document.documentElement.style.setProperty("--navh",n.offsetHeight+"px")}addEventListener("load",f);addEventListener("resize",f);addEventListener("hashchange",function(){setTimeout(f,50)})})();</script>
+</body></html>
