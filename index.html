@@ -487,6 +487,47 @@ footer .links{flex-wrap:wrap}
 .home .card.miel{background:#e44b04;color:#f4bb0c;border-color:#e44b04}.home .card.sauce{background:#EE3524;color:#f3ecdd;border-color:#EE3524}.home .card.huile{background:#c2cc5a;color:#2b4320;border-color:#c2cc5a}.pg .famc.miel{background:#e44b04;color:#f4bb0c;border-color:#e44b04}.pg .famc.sauce{background:#EE3524;color:#f3ecdd;border-color:#EE3524}.pg .famc.huile{background:#c2cc5a;color:#2b4320;border-color:#c2cc5a}.home .card.miel .btn,.pg .famc.miel .btn{border-color:#f4bb0c;color:#f4bb0c}.home .card.sauce .btn,.pg .famc.sauce .btn{border-color:#f3ecdd;color:#f3ecdd}.home .card.huile .btn,.pg .famc.huile .btn{border-color:#2b4320;color:#2b4320}
 .home .ticker,.pg .ticker{background:#e44b04;color:#f4bb0c}.home nav,.pg .top{border-bottom:0}.home .brand-hero .eus{color:var(--brand)}
 .pg .smk{display:block;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}.pg .scard .pic{width:64px;height:64px}.pg .scard .pic .smk{width:44px;height:44px}.pg .projet .visuel .smk{height:72%;width:60%}
+
+/* more stamps, Dec 2026 */
+.st,.tst,.qst,.hst{display:inline-block;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;flex:none}
+.tst{width:1.5em;height:1.25em;vertical-align:-.2em;margin-left:.3em;transform:rotate(-6deg)}
+.parade{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:clamp(.8rem,3vw,2.4rem)}
+.parade .st{width:var(--s,clamp(64px,9vw,118px));aspect-ratio:1;-webkit-mask-position:center bottom;mask-position:center bottom;transition:transform .25s ease}
+.parade .st:nth-child(odd){transform:rotate(-4deg)}.parade .st:nth-child(even){transform:rotate(3deg)}
+.parade .st:hover{transform:translateY(-8px) rotate(0)}
+.parade.left{justify-content:flex-start}
+.home .procession{padding:0 2rem 1rem;color:var(--brand)}
+.home footer .fst{display:flex;justify-content:center;align-items:flex-end;gap:1.6rem;margin:0 auto 1.6rem}
+.home footer .fst .st{width:76px;height:56px;-webkit-mask-position:center bottom;mask-position:center bottom}
+.pg .head:has(>.hst){position:relative;padding-right:180px}
+.pg .head>.hst{position:absolute;right:0;top:0;width:150px;height:150px;color:var(--olive);transform:rotate(4deg)}
+.pg .faq h2:has(.qst){display:flex;align-items:flex-start;gap:.8rem}
+.pg .faq .qst{width:58px;height:58px;color:var(--olive);transform:rotate(-5deg)}
+.pg .faq article:nth-child(even) .qst{color:var(--noir);transform:rotate(5deg)}
+.pg .notice:has(>.st){display:flex;align-items:center;gap:1.4rem}
+.pg .notice>.st{width:96px;height:66px;transform:rotate(-3deg)}
+.pg .steps li{position:relative}
+.pg .steps li>.st{position:absolute;right:0;top:.9rem;width:76px;height:76px;color:var(--olive)}
+.pg .mot-pierre .toast{display:block;width:200px;height:68px;margin:0 auto 1rem}
+.pg .parade.inpg{margin-top:1.6rem}
+.pg .parade.inpg .st{--s:clamp(60px,8vw,96px)}
+.pg #saisons .parade{color:var(--olive)}
+.pg #suite .car{display:block;width:220px;height:120px;margin-top:.6rem;transition:transform .5s ease}
+.pg #suite .car:hover{transform:translateX(30px)}
+.pg .intro-eng .wrap:has(>.st){display:flex;align-items:center;gap:2rem;flex-wrap:wrap}
+.pg .intro-eng .wrap>.st{width:260px;height:110px;color:var(--olive)}
+.pg .animals{padding-block:clamp(2.5rem,7vw,4.5rem);color:var(--olive)}
+@media (max-width:760px){
+  .pg .head:has(>.hst){padding-right:0}
+  .pg .head>.hst{position:static;width:84px;height:84px;order:-1}
+  .pg .faq .qst{width:38px;height:38px}
+  .pg .notice>.st{width:70px;height:48px}
+  .home footer .fst{gap:1rem}.home footer .fst .st{width:44px;height:34px}
+  .parade{gap:.8rem 1.1rem}
+  .home .procession .st:nth-child(n+5){display:none}
+  .pg .intro-eng .wrap>.st{width:200px;height:84px}
+}
+@media (prefers-reduced-motion:reduce){.parade .st,.pg #suite .car{transition:none}}
 </style></head>
 <body><div data-page="accueil"><div class="home chrome"><nav aria-label="Menu principal">
   <a class="logo" href="#accueil" aria-label="oloa, accueil"><span class="mk" style="--m:url(assets/logo_oloa_black.png);aspect-ratio:760/369"></span></a>
@@ -512,11 +553,11 @@ footer .links{flex-wrap:wrap}
   </div>
   <div class="mari-mark tug" role="img" aria-label="Un paysan au béret, les mains sur les bretelles, entre de grandes fleurs" style="--m:url(assets/stamp_flowers_farmer.png)"></div>
 </header>
-
+<section class="procession" aria-hidden="true"><div class="parade"><span class="st" aria-hidden="true" style="--m:url(assets/stamp_walker.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_two_cups.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_skater.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_surfboard.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_basket_runner.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_rope.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_walker2.png)"></span></div></section>
 
 <section class="gamme duo rv" id="boissons">
   <header>
-    <h2>Nos premières boissons végétales</h2>
+    <h2>Nos premières boissons végétales<span class="tst" aria-hidden="true" style="--m:url(assets/stamp_crate.png)"></span></h2>
     <p class="eyebrow" style="margin:0"><a href="#la-gamme">Voir toute la gamme</a></p>
   </header>
   <p class="intro">L’Avoine Barista et la Coco Barista sont les deux premiers produits OLOA. Côté avoine*, le grain est nettoyé et décortiqué dans un atelier céréalier en Hegoalde, puis transformé et conditionné à 115 km de cet atelier.<br><small>* Avoine : origine UE.</small></p>
@@ -541,7 +582,7 @@ footer .links{flex-wrap:wrap}
 </section>
 <section class="gamme famille rv" id="famille">
   <header>
-    <h2>La famille s'agrandit</h2>
+    <h2>La famille s'agrandit<span class="tst" aria-hidden="true" style="--m:url(assets/stamp_table.png)"></span></h2>
     <p class="eyebrow" style="margin:0">Bientôt</p>
   </header>
   <div class="cards">
@@ -594,6 +635,7 @@ footer .links{flex-wrap:wrap}
 
 
 </main></div><div class="home"><footer>
+  <div class="fst" aria-hidden="true"><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sunrise.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_rhune.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sailboat.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_lighthouse.png)"></span></div>
   <div class="logo" role="img" aria-label="oloa"><span class="mk" style="--m:url(assets/logo_oloa_black.png);aspect-ratio:760/369"></span></div>
   <p class="addr">37 allée Gaztelu Xoko, 64200 Arcangues — Pays basque<br><a href="mailto:info@oloa.fr">info@oloa.fr</a></p>
   <div class="links"><a href="#la-gamme">La gamme</a><a href="#accueil" data-scroll="mousse">La mousse</a><a href="#notre-histoire">Notre histoire</a><a href="#nos-engagements">Nos engagements</a><a href="#faq">FAQ</a><a href="#mentions-legales">Mentions légales</a></div>
@@ -612,7 +654,7 @@ footer .links{flex-wrap:wrap}
 
 </div><div class="pg"><main>
 <section><div class="wrap">
-  <div class="head" style="margin-bottom:0"><p class="eyebrow">La gamme</p><h1>Nos premières boissons végétales</h1>
+  <div class="head" style="margin-bottom:0"><span class="hst" aria-hidden="true" style="--m:url(assets/stamp_jug.png)"></span><p class="eyebrow">La gamme</p><h1>Nos premières boissons végétales</h1>
   <p class="lead">L’Avoine Barista et la Coco Barista sont les deux premiers produits OLOA. Tout ce qui est écrit sur chaque brique est repris ici.</p>
   <p class="row" style="margin-top:.6rem"><a class="btn ghost" href="#la-gamme" data-scroll="avoine-barista">Avoine Barista</a><a class="btn ghost" href="#la-gamme" data-scroll="coco-barista">Coco Barista</a></p></div>
 </div></section>
@@ -684,9 +726,9 @@ footer .links{flex-wrap:wrap}
     <p><strong>Après ouverture :</strong> conserver au réfrigérateur et consommer avant 3 jours.</p>
   </div></div>
 </div></section>
-<section><div class="wrap"><div class="notice stack"><p><strong>La vente en ligne ouvre bientôt.</strong><br>Pour connaître les disponibilités, écrivez-nous : <a class="mail" href="mailto:info@oloa.fr">info@oloa.fr</a></p></div></div></section>
+<section><div class="wrap"><div class="notice stack"><span class="st" aria-hidden="true" style="--m:url(assets/stamp_van.png)"></span><p><strong>La vente en ligne ouvre bientôt.</strong><br>Pour connaître les disponibilités, écrivez-nous : <a class="mail" href="mailto:info@oloa.fr">info@oloa.fr</a></p></div></div></section>
 <section class="band" id="famille"><div class="wrap">
-  <div class="head"><h2>La famille s’agrandit</h2><p>D’autres produits rejoindront bientôt l’Avoine et la Coco.</p></div>
+  <div class="head"><h2>La famille s’agrandit<span class="tst" aria-hidden="true" style="--m:url(assets/stamp_table.png)"></span></h2><p>D’autres produits rejoindront bientôt l’Avoine et la Coco.</p></div>
   <div class="fam">
     <article class="famc miel"><div class="mk" role="img" aria-label="Une ruche" style="--m:url(assets/stamp_ruche.png)"></div><h3 class="name">Miel piquant</h3><p class="meta">Bientôt</p></article>
     <article class="famc sauce"><div class="mk" role="img" aria-label="Un piment" style="--m:url(assets/stamp_sauce.png)"></div><h3 class="name">Sauce piquante</h3><p class="meta">Bientôt</p></article>
@@ -694,6 +736,7 @@ footer .links{flex-wrap:wrap}
   </div>
 </div></section>
 </main></div><div class="home"><footer>
+  <div class="fst" aria-hidden="true"><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sunrise.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_rhune.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sailboat.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_lighthouse.png)"></span></div>
   <div class="logo" role="img" aria-label="oloa"><span class="mk" style="--m:url(assets/logo_oloa_black.png);aspect-ratio:760/369"></span></div>
   <p class="addr">37 allée Gaztelu Xoko, 64200 Arcangues — Pays basque<br><a href="mailto:info@oloa.fr">info@oloa.fr</a></p>
   <div class="links"><a href="#la-gamme">La gamme</a><a href="#accueil" data-scroll="mousse">La mousse</a><a href="#notre-histoire">Notre histoire</a><a href="#nos-engagements">Nos engagements</a><a href="#faq">FAQ</a><a href="#mentions-legales">Mentions légales</a></div>
@@ -720,6 +763,7 @@ footer .links{flex-wrap:wrap}
   <div class="mk mari" role="img" aria-label="Deux hommes assis côte à côte" style="--m:url(assets/stamp_duo.png);aspect-ratio:862/900"></div>
 </div></section>
 <section class="mot-pierre"><div class="wrap">
+  <span class="st toast" aria-hidden="true" style="--m:url(assets/stamp_toast.png)"></span>
   <p class="part">Un mot de Pierre</p>
   <blockquote>« rapprocher les producteurs des consommateurs »</blockquote>
   <p class="who">— Pierre Crusel</p>
@@ -730,13 +774,13 @@ footer .links{flex-wrap:wrap}
     <p>On souhaite développer des filières avec des producteurs et des ateliers du Pays basque. Notre première boisson à l’avoine permet de raconter une partie de ce travail.</p>
     <p>Le grain est nettoyé et décortiqué dans un atelier céréalier en Hegoalde, puis transformé et conditionné à 115 km de l’atelier.</p></div>
   <ol class="steps">
-    <li><h3>Le grain</h3><p>Notre avoine* est sélectionnée auprès de partenaires agricoles.</p></li>
-    <li><h3>L’atelier, en Hegoalde</h3><p>Le grain est nettoyé, puis décortiqué.</p></li>
-    <li><h3>La brique</h3><p>À 115 km de l’atelier, l’avoine devient une boisson et elle est mise en brique.</p></li>
+    <li><span class="st" aria-hidden="true" style="--m:url(assets/stamp_grain.png)"></span><h3>Le grain</h3><p>Notre avoine* est sélectionnée auprès de partenaires agricoles.</p></li>
+    <li><span class="st" aria-hidden="true" style="--m:url(assets/stamp_windmill.png)"></span><h3>L’atelier, en Hegoalde</h3><p>Le grain est nettoyé, puis décortiqué.</p></li>
+    <li><span class="st" aria-hidden="true" style="--m:url(assets/stamp_carton.png)"></span><h3>La brique</h3><p>À 115 km de l’atelier, l’avoine devient une boisson et elle est mise en brique.</p></li>
   </ol>
   <p class="foot">* Avoine : origine UE.</p>
   <div class="coco">
-    <h3>Et la coco ?</h3>
+    <h3>Et la coco ?<span class="tst" aria-hidden="true" style="--m:url(assets/stamp_coconut.png)"></span></h3>
     <p>Notre ambition de développer de nouvelles filières agricoles au Pays basque s’inscrit avant tout dans des projets qui ont du sens pour notre territoire, comme celui de l’avoine.</p>
     <p>Si la noix de coco ne peut évidemment pas être cultivée sous nos latitudes, le développement de notre boisson végétale à base de coco répond à une demande importante de nos clients. Cette référence représente des volumes et des enjeux de développement moindres que ceux de l’avoine, mais elle nous permet de proposer une gamme adaptée aux attentes de nos clients.</p>
     <p><em>Notre ancrage territorial guide nos engagements agricoles, sans pour autant nous empêcher de proposer des produits complémentaires lorsque cela répond à un véritable besoin.</em></p>
@@ -751,6 +795,7 @@ footer .links{flex-wrap:wrap}
   <p>L’idée est de créer des occasions de travail et d’apprentissage pour les personnes en situation de handicap, à partir de projets qui répondent aux besoins de l’ESAT.</p>
   
   <p class="row"><a class="btn" style="--ink:var(--fond);--bg:var(--olive)" href="#nos-engagements">Découvrir nos engagements</a></p>
+  <div class="parade left inpg" aria-hidden="true"><span class="st" aria-hidden="true" style="--m:url(assets/stamp_barn.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_tree.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_fence.png)"></span></div>
 </div></section>
 
 <section id="saisons"><div class="wrap stack">
@@ -758,7 +803,7 @@ footer .links{flex-wrap:wrap}
   <h2>Cultiver au rythme des saisons</h2>
   <p class="lead">On veut cultiver en respectant le rythme des saisons et la terre qui nous accueille.</p>
   <p>Nos projets pour l’environnement sont encore en préparation. On les racontera ici quand ils auront commencé.</p>
-  
+  <div class="parade left inpg" aria-hidden="true"><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sun.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_rain.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sunflowers.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_fir.png)"></span></div>
 </div></section>
 
 <section class="band" id="suite"><div class="wrap stack">
@@ -767,10 +812,12 @@ footer .links{flex-wrap:wrap}
   <p class="lead">L’Avoine Barista et la Coco Barista sont nos deux premiers produits.</p>
   <p>On prépare la suite : du miel piquant, une sauce piquante et une huile d’olive.</p>
   <p class="row"><a class="btn" href="#la-gamme" data-scroll="famille">Voir « La famille s’agrandit »</a></p>
+  <span class="st car" aria-hidden="true" style="--m:url(assets/stamp_surfcar.png)"></span>
 </div></section>
 
 
 </main></div><div class="home"><footer>
+  <div class="fst" aria-hidden="true"><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sunrise.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_rhune.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sailboat.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_lighthouse.png)"></span></div>
   <div class="logo" role="img" aria-label="oloa"><span class="mk" style="--m:url(assets/logo_oloa_black.png);aspect-ratio:760/369"></span></div>
   <p class="addr">37 allée Gaztelu Xoko, 64200 Arcangues — Pays basque<br><a href="mailto:info@oloa.fr">info@oloa.fr</a></p>
   <div class="links"><a href="#la-gamme">La gamme</a><a href="#accueil" data-scroll="mousse">La mousse</a><a href="#notre-histoire">Notre histoire</a><a href="#nos-engagements">Nos engagements</a><a href="#faq">FAQ</a><a href="#mentions-legales">Mentions légales</a></div>
@@ -789,13 +836,13 @@ footer .links{flex-wrap:wrap}
 
 </div><div class="pg"><main class="eng">
 <section><div class="wrap">
-  <div class="head" style="margin-bottom:0"><p class="eyebrow">Nos engagements · Arbonne</p><h1>Nos engagements</h1>
+  <div class="head" style="margin-bottom:0"><span class="hst" aria-hidden="true" style="--m:url(assets/stamp_overalls.png)"></span><p class="eyebrow">Nos engagements · Arbonne</p><h1>Nos engagements</h1>
   <p class="lead">Avec l’ESAT Gure Nahia, on souhaite développer des projets agricoles et créer des possibilités de travail et d’apprentissage à Arbonne.</p>
   <p>Notre soutien prendra plusieurs formes : la rémunération des activités réalisées, le partage d’une partie de nos bénéfices, les dons et les investissements dans des projets agricoles. Retrouvez ici le rôle de chaque contribution et les avancées des projets.</p>
   </div>
 </div></section>
 
-<section class="intro-eng"><div class="wrap"><p class="lead" style="max-width:44rem">Ces engagements font partie d’OLOA depuis le début. Travailler avec les producteurs d’ici et faire grandir des projets agricoles avec l’ESAT Gure Nahia, c’est une façon concrète de faire vivre le projet qu’on a envie de construire.</p></div></section>
+<section class="intro-eng"><div class="wrap"><p class="lead" style="max-width:44rem">Ces engagements font partie d’OLOA depuis le début. Travailler avec les producteurs d’ici et faire grandir des projets agricoles avec l’ESAT Gure Nahia, c’est une façon concrète de faire vivre le projet qu’on a envie de construire.</p><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sheep_trio.png)"></span></div></section>
 <section class="band" id="soutien"><div class="wrap">
   <div class="head"><h2>Comment OLOA soutient Gure Nahia</h2><p class="hint-d">Choisissez une carte pour afficher son détail.</p></div>
   <div class="soutien">
@@ -836,7 +883,9 @@ footer .links{flex-wrap:wrap}
       </div>
   </div>
 </div></section>
+<section class="band animals" aria-hidden="true"><div class="wrap"><div class="parade"><span class="st" aria-hidden="true" style="--m:url(assets/stamp_cow.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sheep.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_hen.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_pig.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_horse.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_goat.png)"></span></div></div></section>
 </main></div><div class="home"><footer>
+  <div class="fst" aria-hidden="true"><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sunrise.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_rhune.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sailboat.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_lighthouse.png)"></span></div>
   <div class="logo" role="img" aria-label="oloa"><span class="mk" style="--m:url(assets/logo_oloa_black.png);aspect-ratio:760/369"></span></div>
   <p class="addr">37 allée Gaztelu Xoko, 64200 Arcangues — Pays basque<br><a href="mailto:info@oloa.fr">info@oloa.fr</a></p>
   <div class="links"><a href="#la-gamme">La gamme</a><a href="#accueil" data-scroll="mousse">La mousse</a><a href="#notre-histoire">Notre histoire</a><a href="#nos-engagements">Nos engagements</a><a href="#faq">FAQ</a><a href="#mentions-legales">Mentions légales</a></div>
@@ -857,16 +906,17 @@ footer .links{flex-wrap:wrap}
 <section><div class="wrap">
   <div class="head"><p class="eyebrow">FAQ</p><h1>Vos questions</h1></div>
   <div class="faq">
-    <article><h2 class="h3">Quelle différence entre l’Avoine et la Coco ?</h2><div class="stack"><p>L’<strong>Avoine Barista</strong> est à base d’avoine (14 %), enrichie en calcium et en vitamines B2, B12 et D. La <strong>Coco Barista</strong> est à base d’extrait de noix de coco (4,5 %), enrichie en calcium. Les deux sont en brique de 1 L et pensées pour le café.</p><p><a class="link" href="#la-gamme">Voir la gamme</a></p></div></article>
+    <article><h2 class="h3"><span class="qst" aria-hidden="true" style="--m:url(assets/stamp_toast2.png)"></span>Quelle différence entre l’Avoine et la Coco ?</h2><div class="stack"><p>L’<strong>Avoine Barista</strong> est à base d’avoine (14 %), enrichie en calcium et en vitamines B2, B12 et D. La <strong>Coco Barista</strong> est à base d’extrait de noix de coco (4,5 %), enrichie en calcium. Les deux sont en brique de 1 L et pensées pour le café.</p><p><a class="link" href="#la-gamme">Voir la gamme</a></p></div></article>
     
-    <article><h2 class="h3">Que contiennent-elles ?</h2><div class="stack"><p>La liste complète des ingrédients et les valeurs pour 100 ml sont sur la page La gamme.</p><p><a class="link" href="#la-gamme" data-scroll="avoine-barista">Ingrédients de l’Avoine</a><br><a class="link" href="#la-gamme" data-scroll="coco-barista">Ingrédients de la Coco</a></p></div></article>
-    <article><h2 class="h3">Quels allergènes sont indiqués ?</h2><div class="stack"><p><strong>Les deux briques portent la mention « peut contenir des fruits à coque ».</strong> L’Avoine Barista contient de l’avoine et porte la mention « sans gluten ».</p><p>Le détail est sur chaque fiche.</p></div></article>
-    <article><h2 class="h3">Comment les conserver après ouverture ?</h2><div class="stack"><p>Au réfrigérateur, et à consommer avant 3 jours. Avant ouverture, conservez la brique au frais et au sec.</p></div></article>
-    <article><h2 class="h3">Où sont-elles fabriquées ?</h2><div class="stack"><p>Notre avoine est nettoyée et décortiquée dans un atelier céréalier en Hegoalde, puis transformée et conditionnée à 115 km de cet atelier.</p><p><a class="link" href="#notre-histoire">Lire notre histoire</a></p></div></article>
-    <article><h2 class="h3">Comment les acheter ?</h2><div class="stack"><p>La vente en ligne ouvre bientôt. D’ici là, écrivez-nous pour connaître les disponibilités : <a class="mail" href="mailto:info@oloa.fr">info@oloa.fr</a></p></div></article>
+    <article><h2 class="h3"><span class="qst" aria-hidden="true" style="--m:url(assets/stamp_spoon.png)"></span>Que contiennent-elles ?</h2><div class="stack"><p>La liste complète des ingrédients et les valeurs pour 100 ml sont sur la page La gamme.</p><p><a class="link" href="#la-gamme" data-scroll="avoine-barista">Ingrédients de l’Avoine</a><br><a class="link" href="#la-gamme" data-scroll="coco-barista">Ingrédients de la Coco</a></p></div></article>
+    <article><h2 class="h3"><span class="qst" aria-hidden="true" style="--m:url(assets/stamp_nut.png)"></span>Quels allergènes sont indiqués ?</h2><div class="stack"><p><strong>Les deux briques portent la mention « peut contenir des fruits à coque ».</strong> L’Avoine Barista contient de l’avoine et porte la mention « sans gluten ».</p><p>Le détail est sur chaque fiche.</p></div></article>
+    <article><h2 class="h3"><span class="qst" aria-hidden="true" style="--m:url(assets/stamp_clock.png)"></span>Comment les conserver après ouverture ?</h2><div class="stack"><p>Au réfrigérateur, et à consommer avant 3 jours. Avant ouverture, conservez la brique au frais et au sec.</p></div></article>
+    <article><h2 class="h3"><span class="qst" aria-hidden="true" style="--m:url(assets/stamp_road.png)"></span>Où sont-elles fabriquées ?</h2><div class="stack"><p>Notre avoine est nettoyée et décortiquée dans un atelier céréalier en Hegoalde, puis transformée et conditionnée à 115 km de cet atelier.</p><p><a class="link" href="#notre-histoire">Lire notre histoire</a></p></div></article>
+    <article><h2 class="h3"><span class="qst" aria-hidden="true" style="--m:url(assets/stamp_basket.png)"></span>Comment les acheter ?</h2><div class="stack"><p>La vente en ligne ouvre bientôt. D’ici là, écrivez-nous pour connaître les disponibilités : <a class="mail" href="mailto:info@oloa.fr">info@oloa.fr</a></p></div></article>
   </div>
 </div></section>
 </main></div><div class="home"><footer>
+  <div class="fst" aria-hidden="true"><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sunrise.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_rhune.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sailboat.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_lighthouse.png)"></span></div>
   <div class="logo" role="img" aria-label="oloa"><span class="mk" style="--m:url(assets/logo_oloa_black.png);aspect-ratio:760/369"></span></div>
   <p class="addr">37 allée Gaztelu Xoko, 64200 Arcangues — Pays basque<br><a href="mailto:info@oloa.fr">info@oloa.fr</a></p>
   <div class="links"><a href="#la-gamme">La gamme</a><a href="#accueil" data-scroll="mousse">La mousse</a><a href="#notre-histoire">Notre histoire</a><a href="#nos-engagements">Nos engagements</a><a href="#faq">FAQ</a><a href="#mentions-legales">Mentions légales</a></div>
@@ -887,13 +937,14 @@ footer .links{flex-wrap:wrap}
 <section><div class="wrap">
   <div class="head"><p class="eyebrow">Informations légales</p><h1>Mentions légales</h1></div>
   <div class="faq">
-    <article><h2 class="h3">Qui publie ce site ?</h2><div class="stack"><p><strong>OLOA SAS</strong>, société en cours de formation.</p><p>37 allée Gaztelu Xoko, 64200 Arcangues, France</p><p>Directeur de la publication : Nicklas Menschel</p></div></article>
-    <article><h2 class="h3">Nous contacter</h2><div class="stack"><p>Téléphone : <a class="link" href="tel:+33766673159">07 66 67 31 59</a></p><p>E-mail : <a class="mail" href="mailto:info@oloa.fr">info@oloa.fr</a></p></div></article>
-    <article><h2 class="h3">Qui héberge ce site ?</h2><div class="stack"><p>Le site est hébergé par GitHub Pages, un service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p></div></article>
-    <article><h2 class="h3">Vos données personnelles</h2><div class="stack"><p>Ce site ne dépose aucun cookie et n’utilise aucun outil de mesure d’audience ni de suivi.</p><p>Les polices de caractères sont fournies par Google Fonts. Quand vous ouvrez une page, votre navigateur les demande aux serveurs de Google, qui reçoivent donc votre adresse IP.</p><p>Si vous nous écrivez, nous utilisons votre adresse e-mail uniquement pour vous répondre.</p><p>Pour toute question sur vos données : <a class="mail" href="mailto:info@oloa.fr">info@oloa.fr</a></p></div></article>
+    <article><h2 class="h3"><span class="qst" aria-hidden="true" style="--m:url(assets/stamp_paper.png)"></span>Qui publie ce site ?</h2><div class="stack"><p><strong>OLOA SAS</strong>, société en cours de formation.</p><p>37 allée Gaztelu Xoko, 64200 Arcangues, France</p><p>Directeur de la publication : Nicklas Menschel</p></div></article>
+    <article><h2 class="h3"><span class="qst" aria-hidden="true" style="--m:url(assets/stamp_radio.png)"></span>Nous contacter</h2><div class="stack"><p>Téléphone : <a class="link" href="tel:+33766673159">07 66 67 31 59</a></p><p>E-mail : <a class="mail" href="mailto:info@oloa.fr">info@oloa.fr</a></p></div></article>
+    <article><h2 class="h3"><span class="qst" aria-hidden="true" style="--m:url(assets/stamp_house.png)"></span>Qui héberge ce site ?</h2><div class="stack"><p>Le site est hébergé par GitHub Pages, un service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p></div></article>
+    <article><h2 class="h3"><span class="qst" aria-hidden="true" style="--m:url(assets/stamp_chair.png)"></span>Vos données personnelles</h2><div class="stack"><p>Ce site ne dépose aucun cookie et n’utilise aucun outil de mesure d’audience ni de suivi.</p><p>Les polices de caractères sont fournies par Google Fonts. Quand vous ouvrez une page, votre navigateur les demande aux serveurs de Google, qui reçoivent donc votre adresse IP.</p><p>Si vous nous écrivez, nous utilisons votre adresse e-mail uniquement pour vous répondre.</p><p>Pour toute question sur vos données : <a class="mail" href="mailto:info@oloa.fr">info@oloa.fr</a></p></div></article>
   </div>
 </div></section>
 </main></div><div class="home"><footer>
+  <div class="fst" aria-hidden="true"><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sunrise.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_rhune.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sailboat.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_lighthouse.png)"></span></div>
   <div class="logo" role="img" aria-label="oloa"><span class="mk" style="--m:url(assets/logo_oloa_black.png);aspect-ratio:760/369"></span></div>
   <p class="addr">37 allée Gaztelu Xoko, 64200 Arcangues — Pays basque<br><a href="mailto:info@oloa.fr">info@oloa.fr</a></p>
   <div class="links"><a href="#la-gamme">La gamme</a><a href="#accueil" data-scroll="mousse">La mousse</a><a href="#notre-histoire">Notre histoire</a><a href="#nos-engagements">Nos engagements</a><a href="#faq">FAQ</a><a href="#mentions-legales">Mentions légales</a></div>
