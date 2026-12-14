@@ -507,8 +507,8 @@ footer .links{flex-wrap:wrap}
 .pg .faq article:nth-child(even) .qst{color:var(--noir);transform:rotate(5deg)}
 .pg .notice:has(>.st){display:flex;align-items:center;gap:1.4rem}
 .pg .notice>.st{width:96px;height:66px;transform:rotate(-3deg)}
-.pg .steps li{position:relative}
-.pg .steps li>.st{position:absolute;right:0;top:.9rem;width:76px;height:76px;color:var(--olive)}
+.pg .steps li{position:relative;display:flex;flex-direction:column}
+.pg .steps li>.st{display:block;order:-1;width:120px;height:84px;margin:.2rem 0 .9rem;-webkit-mask-position:left bottom;mask-position:left bottom;color:var(--olive)}
 .pg .mot-pierre .toast{display:block;width:200px;height:68px;margin:0 auto 1rem}
 .pg .parade.inpg{margin-top:1.6rem}
 .pg .parade.inpg .st{--s:clamp(60px,8vw,96px)}
@@ -547,9 +547,10 @@ footer .links{flex-wrap:wrap}
 .pg .t-coco{--bg:var(--fond);--ink:var(--bleu)}
 .home .card.t-coco{background:#DFEDF6;color:#1840C8;border-color:#1840C8}.pg .t-coco{--ink:var(--bleu)}.pg .projet .avance{border:2px solid var(--bleu)}
 .home .card.t-avoine{border-color:#2b4320}
-.pg .wave{display:block;width:100%;height:60px}
+.pg .wave{display:block;width:100%;height:60px;margin-bottom:-1px;position:relative;z-index:1}
 .fwave{display:block;width:100%;height:60px;margin-top:-1px;fill:#546024}
 .home .band.srail-band{background:#c2cc5a}
+.pg .band.srail-band{background:#c2cc5a;border-top:0;padding:3.5rem 2rem}.pg .srail{display:flex;gap:clamp(1rem,4vw,3rem);justify-content:center;align-items:flex-end;flex-wrap:wrap;max-width:1100px;margin:0 auto}.pg .srail .mk{display:block;width:clamp(70px,12vw,140px);aspect-ratio:1;background:currentColor;-webkit-mask:var(--m) center bottom/contain no-repeat;mask:var(--m) center bottom/contain no-repeat}.pg .srail .mk:nth-child(odd){transform:rotate(-4deg)}.pg .srail .mk:nth-child(even){transform:rotate(3deg)}
 </style></head>
 <body><div data-page="accueil"><div class="home chrome"><nav aria-label="Menu principal">
   <a class="logo" href="#accueil" aria-label="oloa, accueil"><span class="mk" style="--m:url(assets/logo_oloa_black.png);aspect-ratio:760/369"></span></a>
@@ -786,7 +787,7 @@ footer .links{flex-wrap:wrap}
 <section class="hero split" id="jeune-marque"><div class="wrap">
   <div class="stack">
     <h1>Notre histoire</h1>
-    <p class="lead">OLOA, c’est un projet lancé par Pierre Crusel et Nicklas Menschel, avec l’envie de créer des produits qu’on aime et de travailler avec les gens d’ici.</p>
+    <p class="lead">OLOA, c’est un projet lancé au Pays basque, avec l’envie de créer des produits qu’on aime et de travailler avec les gens d’ici.</p>
     <p>On aimerait tisser plus de liens entre les deux côtés du Pays basque, donner de la place aux savoir-faire agricoles et faire grandir des projets avec l’ESAT Gure Nahia, à Arbonne.</p>
   </div>
   <div class="mk mari" role="img" aria-label="Deux hommes assis côte à côte" style="--m:url(assets/stamp_duo.png);aspect-ratio:862/900"></div>
@@ -824,7 +825,6 @@ footer .links{flex-wrap:wrap}
   <p>L’idée est de créer des occasions de travail et d’apprentissage pour les personnes en situation de handicap, à partir de projets qui répondent aux besoins de l’ESAT.</p>
   
   <p class="row"><a class="btn" style="--ink:var(--fond);--bg:var(--olive)" href="#nos-engagements">Découvrir nos engagements</a></p>
-  <div class="parade left inpg" aria-hidden="true"><span class="st" aria-hidden="true" style="--m:url(assets/stamp_barn.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_tree.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_fence.png)"></span></div>
 </div></section>
 
 <section id="saisons"><div class="wrap stack">
@@ -832,20 +832,21 @@ footer .links{flex-wrap:wrap}
   <h2>Cultiver au rythme des saisons</h2>
   <p class="lead">On veut cultiver en respectant le rythme des saisons et la terre qui nous accueille.</p>
   <p>Nos projets pour l’environnement sont encore en préparation. On les racontera ici quand ils auront commencé.</p>
-  <div class="parade left inpg" aria-hidden="true"><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sun.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_rain.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sunflowers.png)"></span><span class="st" aria-hidden="true" style="--m:url(assets/stamp_fir.png)"></span></div>
 </div></section>
 
+<svg class="wave" style="background:#DFEDF6" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C120,10 240,10 360,32 C480,54 600,54 720,32 C840,10 960,10 1080,32 C1200,54 1320,54 1440,36 L1440,60 L0,60 Z" style="fill:#c2cc5a"/></svg>
+<section class="band srail-band" aria-hidden="true"><div class="srail"><span class="mk" style="--m:url(assets/stamp_walker.png);color:#2b4320"></span><span class="mk" style="--m:url(assets/stamp_basket_runner.png);color:#2b4320"></span><span class="mk" style="--m:url(assets/stamp_walker2.png);color:#2b4320"></span><span class="mk" style="--m:url(assets/stamp_skate.png);color:#2b4320"></span><span class="mk" style="--m:url(assets/stamp_surf.png);color:#2b4320"></span></div></section>
+<svg class="wave" style="background:#c2cc5a" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C120,10 240,10 360,32 C480,54 600,54 720,32 C840,10 960,10 1080,32 C1200,54 1320,54 1440,36 L1440,60 L0,60 Z" style="fill:#1840C8"/></svg>
 <section class="band" id="suite"><div class="wrap stack">
   <p class="part">Et après</p>
   <h2>La suite de l’aventure</h2>
   <p class="lead">L’Avoine Barista et la Coco Barista sont nos deux premiers produits.</p>
   <p>On prépare la suite : du miel piquant, une sauce piquante et une huile d’olive.</p>
   <p class="row"><a class="btn" href="#la-gamme" data-scroll="famille">Voir « La famille s’agrandit »</a></p>
-  <span class="st car" aria-hidden="true" style="--m:url(assets/stamp_surfcar.png)"></span>
 </div></section>
 
 
-</main></div><div class="home"><svg class="fwave" style="background:#DFEDF6" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C120,10 240,10 360,32 C480,54 600,54 720,32 C840,10 960,10 1080,32 C1200,54 1320,54 1440,36 L1440,60 L0,60 Z"/></svg><footer>
+</main></div><div class="home"><svg class="fwave" style="background:#1840C8" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C120,10 240,10 360,32 C480,54 600,54 720,32 C840,10 960,10 1080,32 C1200,54 1320,54 1440,36 L1440,60 L0,60 Z"/></svg><footer>
   <div class="logo" role="img" aria-label="oloa"><span class="mk" style="--m:url(assets/logo_oloa_black.png);aspect-ratio:760/369"></span></div>
   <p class="addr">37 allée Gaztelu Xoko, 64200 Arcangues — Pays basque<br><a href="mailto:info@oloa.fr">info@oloa.fr</a></p>
   <div class="links"><a href="#la-gamme">La gamme</a><a href="#la-mousse">La mousse</a><a href="#notre-histoire">Notre histoire</a><a href="#nos-engagements">Nos engagements</a><a href="#faq">FAQ</a><a href="#mentions-legales">Mentions légales</a></div>
