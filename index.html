@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>OLOA · Boissons végétales barista du Pays basque</title>
-<link rel="icon" type="image/png" href="/assets/favicon_v3_black.png"><meta name="theme-color" content="#FBF6EA">
+<link rel="icon" type="image/png" href="/assets/favicon_v3_black.png"><meta name="theme-color" content="#F4E9D2">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Jost:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap">
-<style>*{margin:0;padding:0;box-sizing:border-box}body{background:#FBF6EA}
+<style>*{margin:0;padding:0;box-sizing:border-box}body{background:#F4E9D2}
 .home{
-    --cream:#fbf6ea; --brand:#2354a5; --brand-deep:#173a78; 
-    --aqua:#f4dcd3; --olive:#8c8a48; --pink:#ebcce2; --brown:#9d612a;
+    --cream:#F4E9D2; --brand:#1E47C6; --brand-deep:#12318F; 
+    --aqua:#F5A6C6; --olive:#55642C; --pink:#F5A6C6; --brown:#C8321A; --sun:#EEA820; --red:#D2401F;
     --ink:var(--brand);
     --display:'Baloo 2',ui-rounded,'Arial Rounded MT Bold',sans-serif;
     --caps:'Jost','Futura',sans-serif;
@@ -32,7 +32,7 @@ html{scroll-behavior:smooth}
 .home .btn.solid{background:var(--brand);color:var(--cream)}
 .home .btn.ghost{background:transparent;color:var(--brand)}
 .home .btn:hover,.home .btn:focus-visible{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--brand)}
-.home .btn.solid:hover{box-shadow:3px 3px 0 rgba(35,84,165,.35)}
+.home .btn.solid:hover{box-shadow:3px 3px 0 rgba(30,71,198,.35)}
 .home .ticker{background:var(--brand);color:var(--cream);overflow:hidden;white-space:nowrap;padding:.5rem 0;
           font-family:var(--cond);font-weight:600;text-transform:uppercase;font-size:.95rem;letter-spacing:.14em}
 .home .ticker .track{display:inline-block;animation:tick 28s linear infinite}
@@ -45,7 +45,7 @@ html{scroll-behavior:smooth}
 .home .hero p.sub{margin:1.4rem 0 2rem;max-width:34rem;font-size:1.08rem}
 .home .hero .actions{display:flex;gap:1rem;flex-wrap:wrap}
 .home .packs{display:flex;justify-content:center;align-items:flex-end}
-.home .packs img{width:40%;max-width:210px;border-radius:6px;box-shadow:0 18px 30px -18px rgba(35,84,165,.5);
+.home .packs img{width:40%;max-width:210px;border-radius:6px;box-shadow:0 18px 30px -18px rgba(30,71,198,.5);
              transition:transform .25s ease}
 .home .packs img:nth-child(1){transform:rotate(-6deg) translateY(12px)}
 .home .packs img:nth-child(2){transform:rotate(4deg) translateY(-14px);z-index:2;margin-left:-4%}
@@ -84,7 +84,7 @@ html{scroll-behavior:smooth}
 .home .box[data-cw=bleu]{--top:#f3ecd8}
 .home .box[data-cw=terre]{--top:#f3ecd8}
 .home .box[data-cw=caramel]{--top:#956435}
-.home .floor{position:absolute;left:50%;bottom:6px;width:calc(var(--cw-w)*1.5);height:34px;margin-left:calc(var(--cw-w)*-.75);border-radius:50%;background:radial-gradient(closest-side,rgba(35,84,165,.35),transparent)}
+.home .floor{position:absolute;left:50%;bottom:6px;width:calc(var(--cw-w)*1.5);height:34px;margin-left:calc(var(--cw-w)*-.75);border-radius:50%;background:radial-gradient(closest-side,rgba(30,71,198,.35),transparent)}
 .home .swatches{display:flex;justify-content:center;gap:.7rem;margin-top:.6rem}
 .home .swatches button{width:26px;height:26px;border-radius:50%;border:3px solid var(--cream);background:var(--sw);box-shadow:0 0 0 2px transparent;cursor:pointer;transition:box-shadow .2s}
 .home .swatches button[aria-pressed=true]{box-shadow:0 0 0 2px var(--brand)}
@@ -115,9 +115,9 @@ html{scroll-behavior:smooth}
 .home .famille{padding-top:0}
 .home .card .mark{width:100%;height:190px;margin:0 auto 1.2rem;background:currentColor;
               -webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
-.home .card.miel{background:#e44b04;color:#f4bb0c;border-color:#e44b04}
-.home .card.sauce{background:#c8231e;color:var(--cream);border-color:#2e6b2f}
-.home .card.huile{background:#c2cc5a;color:#2b4320;border-color:#c2cc5a}
+.home .card.miel{background:var(--sun);color:var(--brand-deep);border-color:var(--sun)}
+.home .card.sauce{background:var(--red);color:var(--cream);border-color:var(--red)}
+.home .card.huile{background:var(--olive);color:#F5B82E;border-color:var(--olive)}
 .home .band{padding:4.5rem 2rem}
 .home .band .inner{max-width:1100px;margin:0 auto}
 .home .band.aqua{background:var(--aqua);color:var(--brand)}
@@ -147,12 +147,12 @@ html{scroll-behavior:smooth}
 .home .mari h2{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,3.4vw,2.9rem);line-height:1.1}
 .home .mari .rail{display:flex;gap:1.4rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 2rem 1.2rem;scrollbar-width:thin}
 .home .mari .rail img{flex:none;width:min(66vw,270px);height:auto;border-radius:6px;scroll-snap-align:center;
-                  box-shadow:0 18px 30px -18px rgba(35,84,165,.55);transition:transform .25s ease}
+                  box-shadow:0 18px 30px -18px rgba(30,71,198,.55);transition:transform .25s ease}
 .home .mari .rail img:nth-child(odd){transform:rotate(-1.5deg)}
 .home .mari .rail img:nth-child(even){transform:rotate(1.5deg)}
 .home .mari .rail img:hover{transform:rotate(0) translateY(-8px)}
 .home .story .btn.light{border-color:var(--cream);color:var(--cream)}
-.home .story .btn.light:hover{box-shadow:3px 3px 0 rgba(254,249,237,.4)}
+.home .story .btn.light:hover{box-shadow:3px 3px 0 rgba(244,233,210,.45)}
 .home footer{padding:3.5rem 2rem 4rem;text-align:center}
 .home footer .logo .mk{height:64px;margin:0 auto 1.4rem}
 .home footer .addr{font-size:.85rem;letter-spacing:.06em;line-height:1.9}
@@ -199,7 +199,7 @@ html{scroll-behavior:smooth}
   .home nav.mnav .links a:focus-visible{outline:3px solid var(--brand);outline-offset:-3px}
   .home nav.mnav .links a[aria-current=page]{background:var(--brand);color:var(--cream)}
   .home nav.mnav .links::after{content:"";flex:none;align-self:center;width:40px;height:4px;border-radius:4px;background:var(--brand);opacity:.25;margin-top:.5rem}
-  .home nav.mnav .scrim{display:block;position:absolute;top:100%;left:0;right:0;height:100vh;z-index:1;background:rgba(23,58,120,.4);visibility:hidden;opacity:0;transition:opacity .18s ease,visibility 0s .18s}
+  .home nav.mnav .scrim{display:block;position:absolute;top:100%;left:0;right:0;height:100vh;z-index:1;background:rgba(18,49,143,.4);visibility:hidden;opacity:0;transition:opacity .18s ease,visibility 0s .18s}
   .home nav.mnav.open .scrim{visibility:visible;opacity:1;transition:opacity .18s ease}
 }
 @media (prefers-reduced-motion:reduce){.home nav .links,.home nav .scrim,.home nav .bars i{transition:none!important}}
@@ -207,8 +207,8 @@ html{scroll-behavior:smooth}
 .home .gamme.duo .cards{grid-template-columns:1fr 1fr;max-width:860px;margin-inline:auto}
 @media (min-width:861px){.home .gamme.duo>header{margin-inline:max(0px,calc((100% - 860px)/2))}.home .gamme.duo>.intro{margin-left:max(0px,calc((100% - 860px)/2))}}
 .home .gamme .intro{max-width:36rem;margin:-1rem 0 2rem;font-size:1.08rem}
-.home .card.t-avoine{background:#E9DFC4;color:#4A4F1E;border-color:#4A4F1E}
-.home .card.t-coco{background:#D9E6EE;color:#2354A5;border-color:#2354A5}
+.home .card.t-avoine{background:#F1E2BE;color:#55642C;border-color:#55642C}
+.home .card.t-coco{background:#C9D8FF;color:#1E47C6;border-color:#1E47C6}
 .home .card.t-avoine img,.home .card.t-coco img{width:100%;max-width:190px;height:auto;border-radius:12px;margin-inline:auto}
 .home .hero .actions .btn{white-space:nowrap}
 .home .hero .jeune{margin-top:1.4rem;max-width:34rem}
@@ -223,7 +223,7 @@ html{scroll-behavior:smooth}
   .home nav .links{display:flex;order:3;width:100%;gap:1.1rem;overflow-x:auto;white-space:nowrap;padding-bottom:.15rem;font-size:.72rem}
   .home .gamme.duo .cards{grid-template-columns:1fr}
 }.pg{
-  --noir:#2354A5; --fond:#FBF6EA; --creme:#E9DFC4; --olive:#4A4F1E; --ciel:#D9E6EE; --bleu:#2354A5; --photo:#F1EEE7;
+  --noir:#1E47C6; --fond:#F4E9D2; --creme:#F1E2BE; --olive:#55642C; --ciel:#C9D8FF; --bleu:#1E47C6; --photo:#F4E9D2; --rose:#F5A6C6; --sun:#EEA820; --rouge:#D2401F; --nuit:#12318F;
   --titre:'Baloo 2',ui-rounded,'Arial Rounded MT Bold',sans-serif;
   --caps:'Jost','Futura','Avenir Next',sans-serif;
   --cond:'Oswald','Arial Narrow',sans-serif;
@@ -316,9 +316,9 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 .pg .famc .mk{height:170px;margin-bottom:1.1rem}
 .pg .famc .name{font-size:clamp(1.5rem,3vw,2rem);line-height:1}
 .pg .famc .meta{font-weight:600;text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;margin:.5rem auto 0}
-.pg .famc.miel{background:#e44b04;color:#f4bb0c;border-color:#e44b04}
-.pg .famc.sauce{background:#c8231e;color:var(--fond);border-color:#2e6b2f}
-.pg .famc.huile{background:#c2cc5a;color:#2b4320;border-color:#c2cc5a}
+.pg .famc.miel{background:var(--sun);color:var(--nuit);border-color:var(--sun)}
+.pg .famc.sauce{background:var(--rouge);color:var(--fond);border-color:var(--rouge)}
+.pg .famc.huile{background:var(--olive);color:#F5B82E;border-color:var(--olive)}
 .pg .part{font-family:var(--cond);font-weight:600;font-size:1rem;letter-spacing:.14em;text-transform:uppercase}
 .pg .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,3vw,2rem)}
 .pg .two>div{border:2.5px solid currentColor;border-radius:18px;padding:1.2rem 1.3rem;min-width:0}
@@ -401,7 +401,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 .brik .cap b:nth-child(4){transform:translateZ(7px);background:#d8d2c6}.brik .cap b:nth-child(5){transform:translateZ(9px);background:#dfd9ce}
 .brik .cap b:nth-child(6){transform:translateZ(11px);background:#d8d2c6}.brik .cap b:nth-child(7){transform:translateZ(13px);background:#dfd9ce}
 .brik .cap b.lid{transform:translateZ(14px);background:radial-gradient(circle at 40% 35%,#ffffff,#ece8e0 70%);box-shadow:inset 0 0 0 3px #e0dbd1,inset 0 0 0 5px rgba(0,0,0,.05)}
-.bfloor{position:absolute;left:50%;bottom:4px;width:calc(var(--w)*1.5);height:32px;margin-left:calc(var(--w)*-.75);border-radius:50%;background:radial-gradient(closest-side,rgba(35,84,165,.32),transparent)}
+.bfloor{position:absolute;left:50%;bottom:4px;width:calc(var(--w)*1.5);height:32px;margin-left:calc(var(--w)*-.75);border-radius:50%;background:radial-gradient(closest-side,rgba(30,71,198,.32),transparent)}
 .bstage img.bstill{display:none;position:absolute;left:50%;top:36px;width:var(--w);height:var(--hf);margin-left:calc(var(--w)/-2);object-fit:cover;border-radius:4px}
 @supports not (transform-style:preserve-3d){.brik{display:none}.bstage img.bstill{display:block}}
 .no3d .brik{display:none}.no3d .bstage img.bstill{display:block}
@@ -463,7 +463,25 @@ footer .links{flex-wrap:wrap}
   .pg .projets{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){.pg .scard{transition:none}.pg .scard:hover{transform:none}}
-.home .brand-hero .mari-mark.tug{max-width:460px;aspect-ratio:737/700;color:var(--brand)}.home .bask-h1{font-family:var(--cond);font-weight:700;text-transform:uppercase;font-size:clamp(3rem,7vw,5.6rem);line-height:.95}.home .eus{font-family:var(--cond);text-transform:uppercase;letter-spacing:.08em;font-weight:500;color:var(--brown);margin-top:.5rem}.home .drink-h{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,4.6vw,3.8rem);line-height:1.02}.home .hero.drink{border-top:3px solid var(--brand)}.home .story{padding-top:2rem}.mot-pierre{text-align:center;padding:3.5rem 1.2rem}.mot-pierre blockquote{font-family:var(--display);font-weight:800;color:var(--brand);font-size:clamp(1.8rem,4vw,3rem);line-height:1.12;margin:.8rem auto 0;max-width:22ch}.mot-pierre .who{margin-top:1rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;color:var(--brown)}#cultiver .foot{margin-top:1rem;font-size:.9rem}#cultiver .coco{margin-top:2.4rem;max-width:44rem;display:flex;flex-direction:column;gap:.8rem}#cultiver .coco h3{font-family:var(--display);font-weight:800;font-size:1.6rem}.intro-eng{padding:0 0 2.4rem}[data-page]{display:none}[data-page].on{display:block}</style></head>
+.home .brand-hero .mari-mark.tug{max-width:460px;aspect-ratio:737/700;color:var(--brand)}.home .bask-h1{font-family:var(--cond);font-weight:700;text-transform:uppercase;font-size:clamp(3rem,7vw,5.6rem);line-height:.95}.home .eus{font-family:var(--cond);text-transform:uppercase;letter-spacing:.08em;font-weight:500;color:var(--brown);margin-top:.5rem}.home .drink-h{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,4.6vw,3.8rem);line-height:1.02}.home .hero.drink{border-top:3px solid var(--brand)}.home .story{padding-top:2rem}.mot-pierre{text-align:center;padding:3.5rem 1.2rem}.mot-pierre blockquote{font-family:var(--display);font-weight:800;color:var(--brand);font-size:clamp(1.8rem,4vw,3rem);line-height:1.12;margin:.8rem auto 0;max-width:22ch}.mot-pierre .who{margin-top:1rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;color:var(--brown)}#cultiver .foot{margin-top:1rem;font-size:.9rem}#cultiver .coco{margin-top:2.4rem;max-width:44rem;display:flex;flex-direction:column;gap:.8rem}#cultiver .coco h3{font-family:var(--display);font-weight:800;font-size:1.6rem}.intro-eng{padding:0 0 2.4rem}[data-page]{display:none}[data-page].on{display:block}
+.home .band.aqua{color:var(--brand-deep)}
+.home .ticker,.pg .ticker{background:var(--red);color:var(--cream)}
+.home .brand-hero{background:var(--cream)}
+.home .hero.drink{background:var(--sun);border-top:0;color:var(--brand-deep);max-width:none;padding-inline:max(2rem,calc((100% - 1136px)/2))}
+.home .hero.drink .btn{border-color:var(--brand-deep)}.home .hero.drink .btn.solid{background:var(--brand-deep)}.home .hero.drink .btn.ghost{color:var(--brand-deep)}
+.home .hero.drink .bfloor{background:radial-gradient(closest-side,rgba(18,49,143,.4),transparent)}
+.home footer{background:var(--brand);color:var(--cream)}
+.pg .mot-pierre{background:var(--rose)}.pg .mot-pierre blockquote{color:var(--nuit)}.pg .mot-pierre .who{color:var(--rouge)}
+.pg #cultiver{background:var(--sun);--noir:var(--nuit);color:var(--nuit);border-top:0}
+.pg .arbonne .part{color:#F5B82E}
+.pg #suite{background:var(--bleu);color:var(--fond);border-top:0}.pg #suite .btn{--ink:var(--fond);--bg:var(--bleu)}
+.pg .aventures{background:var(--rose);color:var(--nuit)}
+.pg #soutien .scard .pic{background:var(--rose);color:var(--nuit)}
+.pg .medal{background:var(--rouge)}
+.pg #projets{background:var(--ciel)}.pg .projet .visuel{background:var(--sun);color:var(--nuit)}
+.pg .notice{background:var(--rose);border-color:var(--nuit);color:var(--nuit)}
+.pg .famc{box-shadow:6px 6px 0 var(--nuit)}
+</style></head>
 <body><div data-page="accueil"><div class="home chrome"><nav aria-label="Menu principal">
   <a class="logo" href="#accueil" aria-label="oloa, accueil"><span class="mk" style="--m:url(assets/logo_oloa_black.png);aspect-ratio:760/369"></span></a>
   <button class="burger" type="button" aria-expanded="false" aria-controls="menu-2" aria-label="Ouvrir le menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span><span aria-hidden="true">Menu</span></button>
