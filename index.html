@@ -515,8 +515,8 @@ footer .links{flex-wrap:wrap}
 .pg #saisons .parade{color:var(--olive)}
 .pg #suite .car{display:block;width:220px;height:120px;margin-top:.6rem;transition:transform .5s ease}
 .pg #suite .car:hover{transform:translateX(30px)}
-.pg .intro-eng .wrap:has(>.st){display:flex;align-items:center;gap:2rem;flex-wrap:wrap}
-.pg .intro-eng .wrap>.st{width:260px;height:110px;color:var(--olive)}
+.pg .wrap:has(>.eng-sun){display:flex;align-items:center;gap:clamp(2rem,5vw,4.5rem)}
+.pg .wrap>.eng-sun{width:340px;height:420px;color:var(--olive)}
 .pg .animals{padding-block:clamp(2.5rem,7vw,4.5rem);color:var(--olive)}
 @media (max-width:760px){
   .pg .head:has(>.hst){padding-right:0}
@@ -526,13 +526,14 @@ footer .links{flex-wrap:wrap}
   .home footer .fst{gap:1rem}.home footer .fst .st{width:44px;height:34px}
   .parade{gap:.8rem 1.1rem}
   .home .procession .st:nth-child(n+5){display:none}
-  .pg .intro-eng .wrap>.st{width:200px;height:84px}
+  .pg .wrap:has(>.eng-sun){flex-direction:column;align-items:flex-start;gap:1.5rem}
+  .pg .wrap>.eng-sun{width:170px;height:210px;order:-1}
 }
 @media (prefers-reduced-motion:reduce){.parade .st,.pg #suite .car{transition:none}}
 .home footer,.home footer a,.home footer .fst .st,.home footer .logo .mk{color:#c2cc5a}.home footer .fst .st,.home footer .logo .mk{background:#c2cc5a}
 .home .card.t-avoine{background:#c2cc5a;color:#2b4320;border-color:#c2cc5a}.home .card.t-avoine .btn{border-color:#2b4320;color:#2b4320}.pg .t-avoine{--bg:#c2cc5a;--ink:#2b4320}
 /* one colour family per band: green with green, blue with blue (Dec 2026) */
-.pg .head>.hst,.pg .faq .qst,.pg .steps li>.st,.pg #saisons .parade,.pg .intro-eng .wrap>.st,.pg #cultiver .tst{color:var(--bleu)}
+.pg .head>.hst,.pg .faq .qst,.pg .steps li>.st,.pg #saisons .parade,.pg .wrap>.eng-sun,.pg #cultiver .tst{color:var(--bleu)}
 .pg .faq article:nth-child(even) .qst{color:var(--nuit)}
 .pg .notice{background:transparent;border-color:var(--bleu);color:var(--bleu)}
 .pg .mot-pierre,.pg .mot-pierre blockquote,.pg .mot-pierre .who,.pg .mot-pierre .part{background-color:transparent;color:#c2cc5a}.pg .mot-pierre{background:#546024}
@@ -879,13 +880,14 @@ footer .links{flex-wrap:wrap}
 
 </div><div class="pg"><main class="eng">
 <section><div class="wrap">
-  <div class="head" style="margin-bottom:0"><span class="hst" aria-hidden="true" style="--m:url(assets/stamp_hoe.png)"></span><p class="eyebrow">Nos engagements · Arbonne</p><h1>Nos engagements</h1>
+  <div class="head" style="margin-bottom:0"><p class="eyebrow">Nos engagements · Arbonne</p><h1>Nos engagements</h1>
   <p class="lead">Avec l’ESAT Gure Nahia, on souhaite développer des projets agricoles et créer des possibilités de travail et d’apprentissage à Arbonne.</p>
   <p>Notre soutien prendra plusieurs formes : la rémunération des activités réalisées, le partage d’une partie de nos bénéfices, les dons et les investissements dans des projets agricoles. Retrouvez ici le rôle de chaque contribution et les avancées des projets.</p>
+  <p class="lead">Ces engagements font partie d’OLOA depuis le début. Travailler avec les producteurs d’ici et faire grandir des projets agricoles avec l’ESAT Gure Nahia, c’est une façon concrète de faire vivre le projet qu’on a envie de construire.</p>
   </div>
+  <span class="st eng-sun" aria-hidden="true" style="--m:url(assets/stamp_sunflowers.png)"></span>
 </div></section>
 
-<section class="intro-eng"><div class="wrap"><p class="lead" style="max-width:44rem">Ces engagements font partie d’OLOA depuis le début. Travailler avec les producteurs d’ici et faire grandir des projets agricoles avec l’ESAT Gure Nahia, c’est une façon concrète de faire vivre le projet qu’on a envie de construire.</p><span class="st" aria-hidden="true" style="--m:url(assets/stamp_sheep_trio.png)"></span></div></section>
 <section class="band" id="soutien"><div class="wrap">
   <div class="head"><h2>Comment OLOA soutient Gure Nahia</h2><p class="hint-d">Choisissez une carte pour afficher son détail.</p></div>
   <div class="soutien">
