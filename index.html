@@ -486,6 +486,7 @@ footer .links{flex-wrap:wrap}
 .home .brand-hero .mari-mark.tug{color:var(--brand)}.home .card.sauce{background:var(--brand);border-color:var(--brand)}.home .card.huile{color:var(--cream)}.pg .famc.sauce{background:var(--bleu);border-color:var(--bleu)}.pg .famc.huile{color:var(--fond)}.home footer{background:var(--olive);color:var(--cream)}
 .home .card.miel{background:#e44b04;color:#f4bb0c;border-color:#e44b04}.home .card.sauce{background:#EE3524;color:#f3ecdd;border-color:#EE3524}.home .card.huile{background:#c2cc5a;color:#2b4320;border-color:#c2cc5a}.pg .famc.miel{background:#e44b04;color:#f4bb0c;border-color:#e44b04}.pg .famc.sauce{background:#EE3524;color:#f3ecdd;border-color:#EE3524}.pg .famc.huile{background:#c2cc5a;color:#2b4320;border-color:#c2cc5a}.home .card.miel .btn,.pg .famc.miel .btn{border-color:#f4bb0c;color:#f4bb0c}.home .card.sauce .btn,.pg .famc.sauce .btn{border-color:#f3ecdd;color:#f3ecdd}.home .card.huile .btn,.pg .famc.huile .btn{border-color:#2b4320;color:#2b4320}
 .home .ticker,.pg .ticker{background:#e44b04;color:#f4bb0c}.home nav,.pg .top{border-bottom:0}.home .brand-hero .eus{color:var(--brand)}
+.pg .smk{display:block;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}.pg .scard .pic{width:64px;height:64px}.pg .scard .pic .smk{width:44px;height:44px}.pg .projet .visuel .smk{height:72%;width:60%}
 </style></head>
 <body><div data-page="accueil"><div class="home chrome"><nav aria-label="Menu principal">
   <a class="logo" href="#accueil" aria-label="oloa, accueil"><span class="mk" style="--m:url(assets/logo_oloa_black.png);aspect-ratio:760/369"></span></a>
@@ -557,7 +558,7 @@ footer .links{flex-wrap:wrap}
       <a class="btn ghost" href="mailto:info@oloa.fr?subject=Pr%C3%A9venez-moi%20%E2%80%94%20sauce%20piquante">Me prévenir</a>
     </article>
     <article class="card huile">
-      <div class="mark" role="img" aria-label="Une bouteille d'huile" style="--m:url(assets/stamp_huile.png)"></div>
+      <div class="mark" role="img" aria-label="Des olives sur leur branche" style="--m:url(assets/stamp_olives.png)"></div>
       <div class="name">Huile d'olive</div>
       <div class="meta">Bientôt</div>
       <a class="btn ghost" href="mailto:info@oloa.fr?subject=Pr%C3%A9venez-moi%20%E2%80%94%20huile%20d%27olive">Me prévenir</a>
@@ -689,7 +690,7 @@ footer .links{flex-wrap:wrap}
   <div class="fam">
     <article class="famc miel"><div class="mk" role="img" aria-label="Une ruche" style="--m:url(assets/stamp_ruche.png)"></div><h3 class="name">Miel piquant</h3><p class="meta">Bientôt</p></article>
     <article class="famc sauce"><div class="mk" role="img" aria-label="Un piment" style="--m:url(assets/stamp_sauce.png)"></div><h3 class="name">Sauce piquante</h3><p class="meta">Bientôt</p></article>
-    <article class="famc huile"><div class="mk" role="img" aria-label="Une bouteille d'huile" style="--m:url(assets/stamp_huile.png)"></div><h3 class="name">Huile d’olive</h3><p class="meta">Bientôt</p></article>
+    <article class="famc huile"><div class="mk" role="img" aria-label="Des olives sur leur branche" style="--m:url(assets/stamp_olives.png)"></div><h3 class="name">Huile d’olive</h3><p class="meta">Bientôt</p></article>
   </div>
 </div></section>
 </main></div><div class="home"><footer>
@@ -716,7 +717,7 @@ footer .links{flex-wrap:wrap}
     <p class="lead">OLOA, c’est un projet lancé par Pierre Crusel et Nicklas Menschel, avec l’envie de créer des produits qu’on aime et de travailler avec les gens d’ici.</p>
     <p>On aimerait tisser plus de liens entre les deux côtés du Pays basque, donner de la place aux savoir-faire agricoles et faire grandir des projets avec l’ESAT Gure Nahia, à Arbonne.</p>
   </div>
-  <div class="mk mari" role="img" aria-label="Un paysan au chapeau travaille la terre à la binette" style="--m:url(assets/stamp_hoe.png);aspect-ratio:900/700"></div>
+  <div class="mk mari" role="img" aria-label="Deux hommes assis côte à côte" style="--m:url(assets/stamp_duo.png);aspect-ratio:862/900"></div>
 </div></section>
 <section class="mot-pierre"><div class="wrap">
   <p class="part">Un mot de Pierre</p>
@@ -801,19 +802,19 @@ footer .links{flex-wrap:wrap}
     <svg class="liens" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M50 50L27 27M50 50L73 27M50 50L27 73M50 50L73 73"/></svg>
     <div class="medal" aria-hidden="true"><span>Notre soutien à</span><b>Gure Nahia</b></div>
     <div class="sitem s1">
-      <button type="button" class="scard" id="sbtn1" aria-expanded="false" aria-controls="spanel1"><span class="pic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v22M17 6h14M16 28h16l-2 10a6 6 0 0 1-12 0z"/></svg></span><span class="st"><b>1.</b> Rémunération du travail</span><span class="hint" aria-hidden="true"></span></button>
+      <button type="button" class="scard" id="sbtn1" aria-expanded="false" aria-controls="spanel1"><span class="pic"><span class="smk" style="--m:url(assets/stamp_hoe.png)"></span></span><span class="st"><b>1.</b> Rémunération du travail</span><span class="hint" aria-hidden="true"></span></button>
       <div class="spanel" id="spanel1" role="region" aria-labelledby="sbtn1"><h3>Rémunération du travail</h3><p>Quand les équipes de l’ESAT réaliseront une activité pour OLOA, comme le travail de la terre, le conditionnement ou l’étiquetage, ce travail sera rémunéré.</p></div>
     </div>
     <div class="sitem s2">
-      <button type="button" class="scard" id="sbtn2" aria-expanded="false" aria-controls="spanel2"><span class="pic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="16"/><path d="M24 24V8M24 24l13 9"/></svg></span><span class="st"><b>2.</b> Part des bénéfices reversée</span><span class="hint" aria-hidden="true"></span></button>
+      <button type="button" class="scard" id="sbtn2" aria-expanded="false" aria-controls="spanel2"><span class="pic"><span class="smk" style="--m:url(assets/stamp_apple_hand.png)"></span></span><span class="st"><b>2.</b> Part des bénéfices reversée</span><span class="hint" aria-hidden="true"></span></button>
       <div class="spanel" id="spanel2" role="region" aria-labelledby="sbtn2"><h3>Part des bénéfices reversée</h3><p>On souhaite reverser une partie de nos bénéfices pour soutenir les projets menés avec Gure Nahia.</p></div>
     </div>
     <div class="sitem s3">
-      <button type="button" class="scard" id="sbtn3" aria-expanded="false" aria-controls="spanel3"><span class="pic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="20" width="32" height="20" rx="2"/><path d="M6 14h36v6H6zM24 14v26M24 14c-3-8-12-7-10-2 1 2 5 2 10 2zM24 14c3-8 12-7 10-2-1 2-5 2-10 2z"/></svg></span><span class="st"><b>3.</b> Dons</span><span class="hint" aria-hidden="true"></span></button>
+      <button type="button" class="scard" id="sbtn3" aria-expanded="false" aria-controls="spanel3"><span class="pic"><span class="smk" style="--m:url(assets/stamp_flowers.png)"></span></span><span class="st"><b>3.</b> Dons</span><span class="hint" aria-hidden="true"></span></button>
       <div class="spanel" id="spanel3" role="region" aria-labelledby="sbtn3"><h3>Dons</h3><p>Des dons pourront répondre à des besoins précis de l’ESAT, choisis avec ses équipes.</p></div>
     </div>
     <div class="sitem s4">
-      <button type="button" class="scard" id="sbtn4" aria-expanded="false" aria-controls="spanel4"><span class="pic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 42V22M24 30c-8 0-12-4-12-11 8 0 12 4 12 11zM24 24c0-8 4-13 12-13 0 8-4 13-12 13zM10 42h28"/></svg></span><span class="st"><b>4.</b> Investissements agricoles</span><span class="hint" aria-hidden="true"></span></button>
+      <button type="button" class="scard" id="sbtn4" aria-expanded="false" aria-controls="spanel4"><span class="pic"><span class="smk" style="--m:url(assets/stamp_tractor.png)"></span></span><span class="st"><b>4.</b> Investissements agricoles</span><span class="hint" aria-hidden="true"></span></button>
       <div class="spanel" id="spanel4" role="region" aria-labelledby="sbtn4"><h3>Investissements agricoles</h3><p>On souhaite investir dans des projets agricoles à Arbonne, à commencer par la plantation de notre avoine.</p></div>
     </div>
   </div>
@@ -824,7 +825,7 @@ footer .links{flex-wrap:wrap}
     <ul class="legend"><li class="stat prep">En préparation</li><li class="stat cours">En cours</li><li class="stat fait">Réalisé</li></ul></div>
   <div class="projets">
     <article class="projet">
-      <div class="visuel" role="img" aria-label="Pictogramme : un épi d’avoine"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 44V10M24 16c-5-1-7-4-7-8 5 1 7 4 7 8zM24 16c5-1 7-4 7-8-5 1-7 4-7 8zM24 25c-5-1-7-4-7-8 5 1 7 4 7 8zM24 25c5-1 7-4 7-8-5 1-7 4-7 8zM24 34c-5-1-7-4-7-8 5 1 7 4 7 8zM24 34c5-1 7-4 7-8-5 1-7 4-7 8z"/></svg></div>
+      <div class="visuel" role="img" aria-label="Des épis d’avoine"><span class="smk" style="--m:url(assets/stamp_oat.png)"></span></div>
       <p class="stat prep">En préparation</p>
       <p class="eyebrow">Agriculture · Arbonne</p>
       <h3>Plantation d’avoine à Arbonne</h3>
