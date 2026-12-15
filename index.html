@@ -1006,7 +1006,8 @@ footer .links{flex-wrap:wrap}
   const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.querySelectorAll('.brik:not([data-still])').forEach(box=>{ let a=+box.dataset.turn||-28, b=-8, drag=null, idle=0, moved=0, last=performance.now();
     const draw=()=>{ box.style.transform='rotateX('+b+'deg) rotateY('+a+'deg)'; };
-    const tick=t=>{ const dt=Math.min(100,t-last); last=t; if(!drag){ idle+=dt; if(!still && idle>1500){ a+=dt*0.012; b+=(-8-b)*Math.min(1,dt/900); } } draw(); requestAnimationFrame(tick); }; requestAnimationFrame(tick);
+    const calm=still||!!box.closest('#boissons');
+    const tick=t=>{ const dt=Math.min(100,t-last); last=t; if(!drag){ idle+=dt; if(!calm && idle>1500){ a+=dt*0.012; b+=(-8-b)*Math.min(1,dt/900); } } draw(); requestAnimationFrame(tick); }; requestAnimationFrame(tick);
     box.addEventListener('pointerdown',e=>{ drag={x:e.clientX,y:e.clientY,a,b}; moved=0; box.setPointerCapture(e.pointerId); });
     box.addEventListener('pointermove',e=>{ if(drag){ moved=Math.max(moved,Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)); a=drag.a+(e.clientX-drag.x)*0.6; b=Math.max(-70,Math.min(70,drag.b-(e.clientY-drag.y)*0.6)); draw(); } });
     const up=()=>{ drag=null; idle=0; }; box.addEventListener('pointerup',up); box.addEventListener('pointercancel',up);
