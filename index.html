@@ -204,6 +204,11 @@ html{scroll-behavior:smooth}
 }
 @media (prefers-reduced-motion:reduce){.home nav .links,.home nav .scrim,.home nav .bars i{transition:none!important}}
 .home .gamme.duo{padding-top:0}
+.home .dband{background:#1840C8;color:#DFEDF6;margin-top:-1px}
+.home .dband .gamme.duo{padding-top:2.5rem;padding-bottom:3.5rem}
+.home .dband .gamme.duo,.home .dband .gamme.duo h2,.home .dband .gamme.duo .intro,.home .dband .gamme.duo header a,.home .dband .gamme.duo .tst{color:#DFEDF6}
+.home .dband + .wave{margin-top:-1px}
+.home .dband + .wave + .gamme.famille{padding-top:3rem}
 .home .gamme.duo .cards{grid-template-columns:1fr 1fr;max-width:860px;margin-inline:auto}
 @media (min-width:861px){.home .gamme.duo>header{margin-inline:max(0px,calc((100% - 860px)/2))}.home .gamme.duo>.intro{margin-left:max(0px,calc((100% - 860px)/2))}}
 .home .gamme .intro{max-width:36rem;margin:-1rem 0 2rem;font-size:1.08rem}
@@ -590,7 +595,8 @@ footer .links{flex-wrap:wrap}
   </div>
   <div class="mari-mark tug" role="img" aria-label="Un paysan au béret, les mains sur les bretelles, entre de grandes fleurs" style="--m:url(assets/stamp_flowers_farmer.png)"></div>
 </header>
-<section class="gamme duo rv" id="boissons">
+<svg class="wave" style="background:#DFEDF6" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C120,10 240,10 360,32 C480,54 600,54 720,32 C840,10 960,10 1080,32 C1200,54 1320,54 1440,36 L1440,60 L0,60 Z" style="fill:#1840C8"/></svg>
+<div class="dband"><section class="gamme duo rv" id="boissons">
   <header>
     <h2>Nos premières boissons végétales<span class="tst" aria-hidden="true" style="--m:url(assets/stamp_crate.png)"></span></h2>
     <p class="eyebrow" style="margin:0"><a href="#la-gamme">Voir toute la gamme</a></p>
@@ -614,7 +620,8 @@ footer .links{flex-wrap:wrap}
       <span class="btn ghost">Voir la fiche</span>
     </a></div>
   
-</section>
+</section></div>
+<svg class="wave" style="background:#1840C8" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C120,10 240,10 360,32 C480,54 600,54 720,32 C840,10 960,10 1080,32 C1200,54 1320,54 1440,36 L1440,60 L0,60 Z" style="fill:#DFEDF6"/></svg>
 <section class="gamme famille rv" id="famille">
   <header>
     <h2>La famille s'agrandit</h2>
